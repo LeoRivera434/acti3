@@ -31,3 +31,6 @@ Al seleccionar una opción del Drawer, se debe cerrar el menú automáticamente 
 ![alt text](image-5.png)
 ![alt text](image-6.png)
 ![alt text](image-7.png)
+![alt text](image-8.png)
+![alt text](image-9.png)
+![alt text](image-10.png)
